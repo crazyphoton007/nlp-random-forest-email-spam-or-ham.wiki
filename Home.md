@@ -1,0 +1,1 @@
+I believe that you just need to rerun the code - get_gcp_velocity_performance_data.R code. Actually, the latest wheat planted in 2022 winter. Make sure you year condition is >= 2022 and crop include 5 crops
