@@ -5,3 +5,6 @@ entry_dt_trait[, multi_trait_avg := if (.N > 1) mean(as.numeric(value), na.rm = 
                by = .(regional_hub, crop_material_stage, cms, crops, maturity, organization, season, country, planting_year,
                       owners, state, county, field_name, homesite_name, questioncode, unit, product_name, brand_name,
                       prod_type, product_rm, stack_abbreviation, stack_description, stage, stage_lev, region, region_lev)]
+
+Error in `[.data.table`(entry_dt_trait, , `:=`(multi_trait_avg, if (.N >  : 
+  object 'value' not found
