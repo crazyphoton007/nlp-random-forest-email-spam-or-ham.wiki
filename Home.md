@@ -8,3 +8,6 @@ entry_dt_trait[, multi_trait_avg := if (.N > 1) mean(as.numeric(value), na.rm = 
 
 Error in `[.data.table`(entry_dt_trait, , `:=`(multi_trait_avg, if (.N >  : 
   object 'value' not found
+
+entry_dt_trait[, multi_trait_avg := if (.N == 1) as.numeric(multi_trait) else multi_trait_avg]
+fwrite(entry_dt_trait, paste0(app_dir, '/', trait_file), sep = "\t")
