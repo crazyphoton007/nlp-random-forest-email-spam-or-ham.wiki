@@ -11,3 +11,9 @@ Error in `[.data.table`(entry_dt_trait, , `:=`(multi_trait_avg, if (.N >  :
 
 entry_dt_trait[, multi_trait_avg := if (.N == 1) as.numeric(multi_trait) else multi_trait_avg]
 fwrite(entry_dt_trait, paste0(app_dir, '/', trait_file), sep = "\t")
+
+
+entry_dt_trait[, multi_trait_avg := if (.N > 1) mean(as.numeric(multi_trait), na.rm = TRUE), 
+               by = .(regional_hub, crop_material_stage, cms, crops, maturity, organization, season, country, planting_year,
+                      owners, state, county, field_name, homesite_name, questioncode, unit, product_name, brand_name,
+                      prod_type, product_rm, stack_abbreviation, stack_description, stage, stage_lev, region, region_lev)]
