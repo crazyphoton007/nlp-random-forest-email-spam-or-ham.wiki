@@ -1,9 +1,3 @@
-merge(entry_dt_trait_0, trait_dt, by.x=c("crops","questioncode"), by.y=c("crop","questioncode"))
-
-
-merge(..., unit_dt, by.x=c("region","crops","uomcode"), by.y=c("region","crop","unit_old"))
-
-
 setkey(unit_dt, region)
 setkey(entry_dt_trait_0, region)
 
