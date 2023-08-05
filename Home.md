@@ -1,9 +1,14 @@
-common_cols <- intersect(names(unit_dt), names(entry_dt_trait_0))
-> print(common_cols)
-[1] "region"
-> setkey(unit_dt, crop, region, unit_new)
-Error in setkeyv(x, cols, verbose = verbose, physical = physical) : 
-  some columns are not in the data.table: unit_new
-> setkey(entry_dt_trait_0, crops, region, unit_new)
-Error in setkeyv(x, cols, verbose = verbose, physical = physical) : 
-  some columns are not in the data.table: unit_new
+merge(entry_dt_trait_0, trait_dt, by.x=c("crops","questioncode"), by.y=c("crop","questioncode"))
+
+
+merge(..., unit_dt, by.x=c("region","crops","uomcode"), by.y=c("region","crop","unit_old"))
+
+
+setkey(unit_dt, region)
+setkey(entry_dt_trait_0, region)
+
+missing_in_unit_dt <- unit_dt[!entry_dt_trait_0]
+print(unique(missing_in_unit_dt[, .(crop, region)]))
+
+missing_in_entry_dt_trait_0 <- entry_dt_trait_0[!unit_dt]
+print(unique(missing_in_entry_dt_trait_0[, .(crops, region)]))
