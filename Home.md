@@ -1,3 +1,7 @@
-trait_dt[!crops %in% unique(entry_dt_trait_0$crops), .(crop, questioncode)]
+missing_in_trait_dt <- trait_dt[!.(crop, questioncode) %in% entry_dt_trait_0[, .(crops, questioncode)], .(crop, questioncode)]
+unique(missing_in_trait_dt)
 
-unit_dt[!crops %in% unique(entry_dt_trait_0$crops), .(crop, region, uomcode)]
+missing_in_unit_dt <- unit_dt[!.(crop, region, uomcode) %in% entry_dt_trait_0[, .(crops, region, uomcode)], .(crop, region, uomcode)]
+unique(missing_in_unit_dt)
+
+
