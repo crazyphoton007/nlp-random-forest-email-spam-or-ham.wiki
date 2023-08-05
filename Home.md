@@ -1,3 +1,3 @@
-> unique(unit_dt[crop])
-Error in `[.data.table`(unit_dt, crop) : 
-  crop is not found in calling scope but it is a column of type character. If you wish to select rows where that column contains TRUE, or perhaps that column contains row numbers of itself to select, try DT[(col)], DT[DT$col], or DT[col==TRUE] is particularly clear and is optimized. When the first argument inside DT[...] is a single symbol (e.g. DT[var]), data.table looks for var in calling scope.
+trait_dt[!crops %in% unique(entry_dt_trait_0$crops), .(crop, questioncode)]
+
+unit_dt[!crops %in% unique(entry_dt_trait_0$crops), .(crop, region, uomcode)]
