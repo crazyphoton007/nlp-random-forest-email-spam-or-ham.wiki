@@ -186,3 +186,28 @@ s3write_using(yld.data, FUN = write.csv, bucket = "bay-breeding-np-nadit-6355906
               
               row.names= FALSE)
 
+
+
+**********************************
+
+
+head(get.plot.data)
+# A tibble: 0 x 49
+# … with 49 variables: crop <chr>, trial_year <chr>, test_set_season <chr>,
+#   trial_type <chr>, test_set_id <chr>, program_ref_id <chr>,
+#   pipeline_function <chr>, test_set_name <chr>,
+#   experiment_stage_ref_id <chr>, experiment_type_name <chr>,
+#   harvest_type <chr>, set_rm <dbl>, test_set_entry_id <chr>,
+#   ENTRY_NUMBER <chr>, REP_repetitionNumber <chr>, REP_isRejected <lgl>,
+#   REP_isAbandoned <lgl>, REP_isRelinquished <lgl>,
+#   REP_relinquishmentDate <dttm>, REP_isMapped <lgl>,
+#   track_intent_description <chr>, FIELD_year <chr>, midas_field_id <chr>,
+#   FIELD_name <chr>, planting_date <chr>, harvest_date <chr>,
+#   is_irrigated <lgl>, previous_crop <chr>, tillage_method <chr>,
+#   location_ref_id <chr>, location_name <chr>, Country <chr>, State <chr>,
+#   County <chr>, FIELD_Location <chr>, field_latitude <dbl>,
+#   field_longitude <dbl>, plot_id <chr>, PLT_plotNumber <chr>,
+#   PLT_isPlotDeactivated <lgl>, PLT_deactivatedReason <chr>,
+#   OBS_observationRefCd <chr>, OBS_numValue <dbl>, midas_uom_id <chr>,
+#   OBS_observationRepetition <chr>, OBS_isDeactivated <lgl>,
+#   OBS_isDsrDeactivated <lgl>, GERMPLASM_ID <chr>, pedigree_name <chr>
